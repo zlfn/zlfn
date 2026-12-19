@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kiroo (Chanung)&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 435, Total Commits  (last year) : 1096, Total PRs: 191, Total PRs Merged: 157, Merged PRs Percentage: 82.20, Total Issues: 59, Contributed to (last year): 26</desc>
+        <desc id="descId">Total Stars Earned: 435, Total Commits  (last year) : 1097, Total PRs: 191, Total PRs Merged: 157, Merged PRs Percentage: 82.20, Total Issues: 60, Contributed to (last year): 26</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 20.975940278095386;
+        stroke-dashoffset: 20.851594866968544;
       }
     }
   
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >59</text>
+      >60</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
